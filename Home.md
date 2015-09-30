@@ -9,3 +9,5 @@ Welcome to the droplet-planning wiki!
  - Path routing API
      * `connection_ids = find_path(graph, i, j)`
          - Return list of edge indexes (in `graph` for "short-ish" path between nodes `i` and `j`.
+
+test
