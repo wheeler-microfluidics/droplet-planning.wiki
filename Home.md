@@ -10,4 +10,5 @@ Welcome to the droplet-planning wiki!
      * `connection_ids = find_path(graph, i, j)`
          - Return list of edge indexes (in `graph` for "short-ish" path between nodes `i` and `j`.
 
-test
+# Suggestions #
+* For part 1, I suggest we call it `highlight_connections` because `draw_connections` will draw the basic paths (which you have already implemented) while `highlight_connections` will **highlight** the path we want to traverse
